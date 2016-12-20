@@ -5,6 +5,7 @@ Installation procedure for mbsystem is described [here](http://www.ldeo.columbia
 docker pull ofrei/mbsystem
 docker run -t -i ofrei/mbsystem
 ```
+See `/mbsystem` and `/gmt` folders. `gmt` should be installed to `/opt/gmt`.
 
 The ``mbsystem`` docker image was created with the following `Dockerfile`
 ```
